@@ -31,6 +31,7 @@ gendiff __fixtures__/file1.json __fixtures__/file2.json
 
 - [Сравнение плоских JSON-файлов](https://asciinema.org/a/cO9OgLV7Cs0mmuRD)
 - [Сравнение плоских YAML-файлов](https://asciinema.org/a/CvQiS5BluPUCXKzB)
+- [Сравнение вложенных структур в формате stylish](https://asciinema.org/a/t66RoHHnNqz5K33f)
 
 ---
 
