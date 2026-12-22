@@ -1,0 +1,19 @@
+{
+  "name": "@hexlet/code",
+  "version": "1.0.0",
+  "description": "Compares two configuration files and shows a difference.",
+  "main": "src/index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hosthappvpn999-cmyk/fullstack-javascript-project-46.git"
+  },
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/hosthappvpn999-cmyk/fullstack-javascript-project-46/issues"
+  },
+  "homepage": "https://github.com/hosthappvpn999-cmyk/fullstack-javascript-project-46#readme",
+  "bin": {
+    "gendiff": "bin/gendiff.js"
+  }
+}
