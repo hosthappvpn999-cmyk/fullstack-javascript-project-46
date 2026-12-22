@@ -22,7 +22,11 @@ cd fullstack-javascript-project-46
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+```bash
+gendiff __fixtures__/file1.json __fixtures__/file2.json
+```
+
+[Сравнение плоских JSON-файлов](https://asciinema.org/a/cO9OgLV7Cs0mmuRD)
 
 ---
 
