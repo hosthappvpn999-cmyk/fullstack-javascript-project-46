@@ -1,6 +1,7 @@
 # Вычислитель отличий (JS)
 
 [![hexlet-check](https://github.com/hosthappvpn999-cmyk/fullstack-javascript-project-46/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/hosthappvpn999-cmyk/fullstack-javascript-project-46/actions)
+[![Node CI](https://github.com/hosthappvpn999-cmyk/fullstack-javascript-project-46/actions/workflows/nodejs.yml/badge.svg)](https://github.com/hosthappvpn999-cmyk/fullstack-javascript-project-46/actions/workflows/nodejs.yml)
 
 Узнаете, как создавать cli приложения, парсить и форматировать данные в json, yaml. Научитесь проектировать архитектуру приложений. А также писать unit-тесты.
 
@@ -13,11 +14,13 @@
 
 ## Установка
 
-<!-- Опишите установку: клонирование, зависимости, переменные окружения -->
+Для установки и тестирования нужны Node.js, npm и Make.
 
 ```bash
 git clone https://github.com/hosthappvpn999-cmyk/fullstack-javascript-project-46.git
 cd fullstack-javascript-project-46
+make install
+npm link
 ```
 
 ## Использование

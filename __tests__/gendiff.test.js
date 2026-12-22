@@ -1,0 +1,23 @@
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { expect, test } from "vitest";
+import genDiff from "../src/index.js";
+
+const getFixturePath = (filename) => resolve(import.meta.dirname, "../__fixtures__", filename);
+const readFixture = (filename) => readFileSync(getFixturePath(filename), "utf8").trimEnd();
+
+test("compares flat JSON files", () => {
+  const result = genDiff(getFixturePath("file1.json"), getFixturePath("file2.json"));
+  expect(result).toBe(readFixture("expected-flat.txt"));
+});
+
+test("accepts relative paths", () => {
+  const result = genDiff("__fixtures__/file1.json", "__fixtures__/file2.json");
+  expect(result).toBe(readFixture("expected-flat.txt"));
+});
+
+test("rejects unsupported file formats", () => {
+  expect(() => genDiff(getFixturePath("expected-flat.txt"), getFixturePath("file2.json"))).toThrow(
+    "Unsupported format: txt",
+  );
+});
