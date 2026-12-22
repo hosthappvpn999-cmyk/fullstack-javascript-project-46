@@ -36,6 +36,22 @@ test("formats YAML differences as plain text", () => {
   expect(result).toBe(readFixture("expected-plain.txt"));
 });
 
+test.each([
+  ["file1.json", "file2.json"],
+  ["file1.yml", "file2.yaml"],
+])("formats %s and %s in stylish format explicitly", (file1, file2) => {
+  const result = genDiff(getFixturePath(file1), getFixturePath(file2), "stylish");
+  expect(result).toBe(readFixture("expected-stylish.txt"));
+});
+
+test.each([
+  ["file1.json", "file2.json"],
+  ["file1.yml", "file2.yaml"],
+])("formats %s and %s as JSON", (file1, file2) => {
+  const result = genDiff(getFixturePath(file1), getFixturePath(file2), "json");
+  expect(JSON.parse(result)).toEqual(JSON.parse(readFixture("expected-json.json")));
+});
+
 test("rejects unsupported file formats", () => {
   expect(() =>
     genDiff(getFixturePath("expected-stylish.txt"), getFixturePath("file2.json")),

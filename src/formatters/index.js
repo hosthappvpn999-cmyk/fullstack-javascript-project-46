@@ -1,5 +1,6 @@
 import formatStylish from "./stylish.js";
 import formatPlain from "./plain.js";
+import formatJson from "./json.js";
 
 export default function formatDiff(diff, format) {
   switch (format) {
@@ -7,6 +8,8 @@ export default function formatDiff(diff, format) {
       return formatStylish(diff);
     case "plain":
       return formatPlain(diff);
+    case "json":
+      return formatJson(diff);
     default:
       throw new Error(`Unsupported output format: ${format}`);
   }
