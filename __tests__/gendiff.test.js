@@ -16,6 +16,16 @@ test("accepts relative paths", () => {
   expect(result).toBe(readFixture("expected-flat.txt"));
 });
 
+test("compares flat YAML files", () => {
+  const result = genDiff(getFixturePath("file1.yml"), getFixturePath("file2.yaml"));
+  expect(result).toBe(readFixture("expected-flat.txt"));
+});
+
+test("compares JSON and YAML files", () => {
+  const result = genDiff(getFixturePath("file1.json"), getFixturePath("file2.yaml"));
+  expect(result).toBe(readFixture("expected-flat.txt"));
+});
+
 test("rejects unsupported file formats", () => {
   expect(() => genDiff(getFixturePath("expected-flat.txt"), getFixturePath("file2.json"))).toThrow(
     "Unsupported format: txt",
