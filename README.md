@@ -34,11 +34,11 @@ gendiff --format json __fixtures__/file1.yml __fixtures__/file2.yaml
 
 ## Демонстрации
 
-- [Сравнение плоских JSON-файлов](https://asciinema.org/a/Hu8bNuklEGCFvLVb)
-- [Сравнение плоских YAML-файлов](https://asciinema.org/a/Q43M7QbRT5NI4gkH)
-- [Сравнение вложенных структур в формате stylish](https://asciinema.org/a/DVf88FwvTz1nqIHg)
-- [Вывод в формате plain](https://asciinema.org/a/XYIUyOvs0CELIQmx)
-- [Вывод в формате JSON](https://asciinema.org/a/o5Si23R2hTIegNKB)
+- [Сравнение плоских JSON-файлов](https://asciinema.org/a/PiAiGIFKHKOvQXfS)
+- [Сравнение плоских YAML-файлов](https://asciinema.org/a/6D7WDEZVbuk14s0G)
+- [Сравнение вложенных структур в формате stylish](https://asciinema.org/a/JesoCGZA2vWiD9We)
+- [Вывод в формате plain](https://asciinema.org/a/ixXAcu6LMoZdHFwt)
+- [Вывод в формате JSON](https://asciinema.org/a/EGyf18GxPeysbSvU)
 
 ## Проверка кода
 
